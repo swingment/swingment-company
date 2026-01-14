@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/font-awesome.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="images/favicon.png" />
+    <title>Swingment</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <!-- <img src="images/logo.svg" alt="" width="100" /> -->
+          <h2>Swingment</h2>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#solutions">Solutions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://swingment.hashnode.dev/"
+                >Blog</a
+              >
+            </li>
+          </ul>
+          <span class="nav-item">
+            <span class="fa-stack">
+              <a href="https://facebook.com" target="_blank">
+                <i class="fas fa-circle fa-stack-2x"></i>
+                <i class="fab fa-facebook-f fa-stack-1x text-white"></i>
+              </a>
+            </span>
+            <span class="fa-stack">
+              <a href="https://twitter.com" target="_blank">
+                <i class="fas fa-circle fa-stack-2x"></i>
+                <i class="fab fa-twitter fa-stack-1x text-white"></i>
+              </a>
+            </span>
+          </span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="cyber-grid position-relative">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 pt-5">
+            <h1 class="xl-text mt-5">
+              Cybersecurity Solutions For
+              <span class="body-color fw-bold replace-me"
+                >Small Business, Startups, Enterprise</span
+              >
+            </h1>
+            <p class="lead">
+              Delivering practical cybersecurity solutions that address today's
+              risks, including those amplified by artificial intelligence.
+            </p>
+            <a
+              href="https://swingment.hashnode.dev/"
+              class="btn btn-light text-primary"
+              >Learn More</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Partners -->
+    <section class="partners py-4 overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10 offset-lg-1">
+            <h6 class="text-center mb-4 text-uppercase">Our Partners</h6>
+            <div
+              class="d-flex justify-content-center align-items-center text-center">
+              <div>
+                <img src="images/partner-logo-1.png" alt="" class="mx-4" />
+              </div>
+              <div class="d-none d-sm-block">
+                <img src="images/partner-logo-2.png" alt="" class="mx-4" />
+              </div>
+              <div class="d-none d-md-block">
+                <img src="images/partner-logo-3.png" alt="" class="mx-4" />
+              </div>
+              <div class="d-none d-lg-block">
+                <img src="images/partner-logo-4.png" alt="" class="mx-4" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Area -->
+    <section id="contact" class="contact my-7">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h2 class="fw-bold">Research-driven security for the real world</h2>
+            <hr class="hr-heading" />
+            <p class="lead">
+              We combine practical expertise with continuous research into
+              emerging threats, guided by recognized standards and ethical
+              responsibility.
+            </p>
+            <ul class="list-unstyled lh-lg">
+              <li class="d-flex align-items-center">
+                <i class="fas fa-quote-left mx-3"></i>
+                <div>
+                  <strong>MISSION: </strong> Enable organizations to design,
+                  deploy, and operate secure systems.
+                </div>
+              </li>
+              <li class="d-flex align-items-center">
+                <i class="fas fa-trophy mx-3"></i>
+                <div>
+                  <strong>VISION:</strong> Become a trusted partner recognized
+                  for security engineering excellence.
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-5 offset-md-1">
+            <form
+              name="contact"
+              method="POST"
+              netlify-honeypot="bot-field"
+              data-netlify="true">
+              <div class="mb-4">
+                <input
+                  name="name"
+                  type="text"
+                  class="form-control bg-secondary"
+                  placeholder="Enter name" />
+              </div>
+              <div class="mb-4">
+                <input
+                  name="email"
+                  type="email"
+                  class="form-control bg-secondary"
+                  placeholder="Enter email" />
+              </div>
+              <div class="mb-4">
+                <input
+                  name="phone"
+                  type="text"
+                  class="form-control bg-secondary"
+                  placeholder="Enter phone" />
+              </div>
+              <div class="mb-4">
+                <select
+                  name="interested"
+                  id="interested"
+                  class="form-control bg-secondary">
+                  <option>Interested In...</option>
+                  <option value="cc">Cybersecurity Consultancy</option>
+                  <option value="sesd">
+                    Security Engineering and Software Development
+                  </option>
+                  <option value="dste">
+                    Digital Strategy and Technology Enablement
+                  </option>
+                  <option value="tsa">Training and Security Awareness</option>
+                </select>
+              </div>
+              <div class="mb-4">
+                <textarea
+                  name="message"
+                  class="form-control bg-secondary"
+                  placeholder="We would love to hear from you"></textarea>
+              </div>
+              <div class="mb-4 form-check">
+                <input type="checkbox" id="agree-check" />
+                <label for="agree-check" class="form-check-label">
+                  I agree to the <a href="privacy.html">Privacy Policy</a>
+                </label>
+              </div>
+              <div class="field">
+                <div data-netlify-recaptcha="true"></div>
+              </div>
+              <div class="d-grid gap-2">
+                <input
+                  type="submit"
+                  value="Submit"
+                  class="btn btn-primary text-white" />
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="solutions my-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div
+            class="col-md-6 offset-md-3 d-flex flex-column align-items-center text-center">
+            <h5>
+              <span class="badge bg-primary rounded-0 text-uppercase">
+                Solutions
+              </span>
+            </h5>
+            <h2 class="fw-bold">What We Deliver</h2>
+            <p>Four core services to strengthen your security posture</p>
+          </div>
+        </div>
+        <!-- Solutions Row 1 -->
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <div class="card bg-secondary">
+              <img src="images/solution-1.jpg" alt="" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Cybersecurity Consultancy</h5>
+                <p class="card-text">
+                  Risk identification, mitigation, and management across
+                  systems.
+                </p>
+                <div class="badge bg-primary p-2 text-uppercase">
+                  Management
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="card bg-secondary">
+              <img src="images/solution-2.jpg" alt="" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Software Solutions</h5>
+                <p class="card-text">
+                  Secure, scalable systems built from the ground up.
+                </p>
+                <div class="badge bg-dark p-2 text-uppercase">Engineering</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solutions Row 2 -->
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <div class="card bg-secondary">
+              <img src="images/solution-3.jpg" alt="" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">
+                  Digital Strategy and Technology Enablement
+                </h5>
+                <p class="card-text">
+                  Innovation paired with security best practices.
+                </p>
+                <div class="badge bg-primary p-2 text-uppercase">Marketing</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="card bg-secondary">
+              <img src="images/solution-4.jpg" alt="" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">
+                  Training and Security Awareness
+                </h5>
+                <p class="card-text">
+                  Practical education to improve organizational maturity.
+                </p>
+                <div class="badge bg-dark p-2 text-uppercase">Education</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="bg-secondary projects my-6">
+      <div class="container">
+        <div class="row mb-5">
+          <div
+            class="col-md-6 offset-md-3 d-flex flex-column align-items-center text-center">
+            <h5>
+              <span class="m-3 badge bg-primary rounded-0 text-uppercase">
+                Projects
+              </span>
+            </h5>
+            <h2 class="fw-bold">Project's We Are Proud Of</h2>
+            <p>
+              We take pride in our successful projects and the value they bring
+              to our clients. With our expertise and dedication, we have
+              delivered exceptional results. Here are some highlights
+            </p>
+          </div>
+        </div>
+        <!-- Projects Row 1 -->
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card bg-secondary">
+              <a data-bs-toggle="modal" data-bs-target="#modal1">
+                <img src="images/project-1.png" alt="" class="card-img-top" />
+                <div class="card-body">
+                  <p>
+                    <strong>RCCG Love Assembly</strong> - A district of the RCCG
+                    community in North Macedonia.
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div class="project-modals">
+      <!-- Modal 1 -->
+      <div id="modal1" class="modal fade">
+        <div class="modal-dialog modal-lg mt-7">
+          <div class="modal-content bg-secondary p-5">
+            <div class="row">
+              <div class="col-md-6">
+                <img src="images/project-1.png" alt="" class="img-fluid" />
+              </div>
+              <div class="col-md-6">
+                <h3>RCCG Love Assembly</h3>
+                <p>
+                  Our responsibility included website design, and development,
+                  and security.
+                </p>
+                <a href="#contact" class="btn btn-primary text-white">
+                  More Details
+                </a>
+                <button class="btn btn-light" data-bs-dismiss="modal">
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-6">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 my-3">
+            <h6>About Swingment</h6>
+            <p>
+              Swingment is a dedicated software solutions company that aims to
+              provide exceptional services to its clients. We are committed to
+              delivering innovative and customized solutions that meet your
+              specific business needs.
+            </p>
+          </div>
+
+          <div class="col-md-4 my-3"></div>
+
+          <div class="col-md-4 my-3">
+            <div class="mb-4">
+              <a href="#" class="text-decoration-none">
+                <i class="fab fa-facebook fa-3x text-light mx-2"></i>
+              </a>
+              <a href="#" class="text-decoration-none">
+                <i class="fab fa-twitter fa-3x text-light mx-2"></i>
+              </a>
+              <a href="#" class="text-decoration-none">
+                <i class="fab fa-instagram fa-3x text-light mx-2"></i>
+              </a>
+            </div>
+            <p>
+              We would love to hear from you
+              <a href="mailto:contact@site.com"
+                ><strong>swingment@gmail.com</strong></a
+              >
+            </p>
+            <p>
+              <a href="privacy.html">Privacy Policy</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/replaceme.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
